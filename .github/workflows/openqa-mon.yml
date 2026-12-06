@@ -5,6 +5,8 @@ name: openqa-mon
 
 jobs:
   openqa-mon:
+
+permissions: {}
     name: openqa-mon
     runs-on: ubuntu-latest
     permissions:
