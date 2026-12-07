@@ -3,10 +3,10 @@
 name: openqa-mon
 'on': [push, pull_request]
 
+permissions: {}
+
 jobs:
   openqa-mon:
-
-permissions: {}
     name: openqa-mon
     runs-on: ubuntu-latest
     permissions:
